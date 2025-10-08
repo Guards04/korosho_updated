@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mwenzetu Korosho — Updated</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css" rel="stylesheet"/>
+<style>
+  body { font-family: Arial, sans-serif; scroll-behavior: smooth; }
+  .navbar { transition: background-color .3s ease; }
+  .navbar.scrolled { background-color: #2596be !important; }
+  #hero {
+    background: url('images/001_4c10f237-a521-406b-aa11-e0c89a2dc76d.jpg') no-repeat center center/cover;
+    height: 70vh; position: relative; display:flex; align-items:center; justify-content:center; color:#fff;
+  }
+  #hero::before{ content:""; position:absolute; inset:0; background:rgba(0,0,0,.4); }
+  #hero .hero-content{ position:relative; z-index:2; text-align:center; }
+  #hero h1{ font-size:3rem; font-weight:700; }
+  #hero p{ font-size:1.2rem; }
+  @media (max-width:768px) {
+    #hero{ height:50vh; }
+    #hero h1{ font-size:1.6rem; }
+  }
+
+  .section-title{ color:#2596be; font-weight:700; }
+
+  /* Masonry gallery using CSS columns */
+  .masonry {
+    column-count: 3;
+    column-gap: 18px; /* medium spacing */
+  }
+  @media (max-width: 992px) {
+    .masonry { column-count: 2; }
+  }
+  @media (max-width: 576px) {
+    .masonry { column-count: 1; }
+  }
+  .masonry-item {
+    break-inside: avoid;
+    margin-bottom: 18px;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 6px 18px rgba(0,0,0,0.08);
+  }
+  .masonry-item img {
+    width:100%;
+    height:auto;
+    display:block;
+    opacity:0;
+    transform:scale(0.98);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  .masonry-item img.loaded {
+    opacity:1;
+    transform:scale(1);
+  }
+
+  /* contact card */
+  .contact-card{ background:#fff; border-radius:10px; padding:20px; box-shadow:0 4px 12px rgba(0,0,0,.08); }
+
+  footer{ background:#2596be; color:#fff; text-align:center; padding:18px 0; margin-top:30px; }
+
+  .whatsapp-float{ position:fixed; bottom:20px; right:20px; z-index:100; background:#25D366; color:#fff; padding:12px 16px; border-radius:50px; text-decoration:none; box-shadow:0 2px 6px rgba(0,0,0,.2); }
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-transparent fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">Mwenzetu Korosho</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section id="hero">
+  <div class="hero-content">
+    <h1>Excellence in Every Cashew</h1>
+    <p>Premium Quality Cashew Nuts from Tanzania</p>
+  </div>
+</section>
+
+<section id="about" class="py-5 container">
+  <h2 class="text-center section-title mb-4">About Us</h2>
+  <p>Welcome to Mwenzetu Cashew, where premium quality meets business creativity. We value every customer as part of our family, ensuring excellent service at all times.</p>
+</section>
+
+<section id="products" class="py-5 bg-light container">
+  <h2 class="text-center section-title mb-4">Our Products</h2>
+  <div class="table-responsive">
+    <table class="table table-bordered table-striped text-center align-middle">
+      <thead>
+        <tr><th>Package</th><th>Retail Price</th><th>Wholesale Price</th><th>Description</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Mini Pack (60g)</td><td>Tsh 2,000/=</td><td>Tsh 1,500/=</td><td>Perfect for a quick taste or personal use</td></tr>
+        <tr><td>Starter Pack (100g)</td><td>Tsh 3,000/=</td><td>Tsh 2,500/=</td><td>Ideal for light snacking or solo meals</td></tr>
+        <tr><td>Family Lite (150g)</td><td>Tsh 5,000/=</td><td>Tsh 4,300/=</td><td>Enough for a small family or shared treat</td></tr>
+        <tr><td>Family Pack (200g)</td><td>Tsh 6,000/=</td><td>Tsh 5,000/=</td><td>Great choice for a family meal or gathering</td></tr>
+        <tr><td>Value Pack (250g)</td><td>Tsh 8,000/=</td><td>Tsh 6,500/=</td><td>Balanced size with great value for money</td></tr>
+        <tr><td>Mega Pack (300g)</td><td>Tsh 10,000/=</td><td>Tsh 8,000/=</td><td>Larger portion for heavy users or group sharing</td></tr>
+        <tr><td>Half Kilo Pack (500g)</td><td>Tsh 12,500/=</td><td>Tsh 15,000/=</td><td>Perfect for regular use and lasting supply</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="services" class="py-5 container">
+  <h2 class="text-center section-title mb-4">Our Services</h2>
+  <div class="row text-center">
+    <div class="col-md-4"><h5>Marketing</h5><p>Promoting our brand using modern strategies.</p></div>
+    <div class="col-md-4"><h5>Targeting</h5><p>Identifying high-demand markets with precision.</p></div>
+    <div class="col-md-4"><h5>Supporting</h5><p>Providing commercial & technical support to partners.</p></div>
+  </div>
+</section>
+
+<section id="gallery" class="py-5 bg-light container">
+  <h2 class="text-center section-title mb-4">Gallery</h2>
+  <div class="masonry">
+    <div class="masonry-item">
+      <a href="images/001_4c10f237-a521-406b-aa11-e0c89a2dc76d.jpg" data-lightbox="cashew-gallery">
+        <img src="images/001_4c10f237-a521-406b-aa11-e0c89a2dc76d.jpg" alt="" loading="lazy"/>
+      </a>
+    </div>
+    <div class="masonry-item">
+      <a href="images/002_67574e83-9049-48a1-816e-a2dfcc35b413.jpg" data-lightbox="cashew-gallery">
+        <img src="images/002_67574e83-9049-48a1-816e-a2dfcc35b413.jpg" alt="" loading="lazy"/>
+      </a>
+    </div>
+    <div class="masonry-item">
+      <a href="images/003_f3c943ad-634f-4d65-ae7b-555c4868a1a5.jpg" data-lightbox="cashew-gallery">
+        <img src="images/003_f3c943ad-634f-4d65-ae7b-555c4868a1a5.jpg" alt="" loading="lazy"/>
+      </a>
+    </div>
+    <div class="masonry-item">
+      <a href="images/004_6fb8abff-c853-44e7-ad39-b7d257bd93df.jpg" data-lightbox="cashew-gallery">
+        <img src="images/004_6fb8abff-c853-44e7-ad39-b7d257bd93df.jpg" alt="" loading="lazy"/>
+      </a>
+    </div>
+    <div class="masonry-item">
+      <a href="images/005_e45001a5-2a2b-4455-a2ea-2086c4012fd3.jpg" data-lightbox="cashew-gallery">
+        <img src="images/005_e45001a5-2a2b-4455-a2ea-2086c4012fd3.jpg" alt="" loading="lazy"/>
+      </a>
+    </div>
+    <div class="masonry-item">
+      <a href="images/006_e2244271-91da-4dbc-8edd-361ef33ba2cf.jpg" data-lightbox="cashew-gallery">
+        <img src="images/006_e2244271-91da-4dbc-8edd-361ef33ba2cf.jpg" alt="" loading="lazy"/>
+      </a>
+    </div>
+    <div class="masonry-item">
+      <a href="images/007_d6de0469-6297-48a2-bde5-3d0f11c14415.jpg" data-lightbox="cashew-gallery">
+        <img src="images/007_d6de0469-6297-48a2-bde5-3d0f11c14415.jpg" alt="" loading="lazy"/>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact" class="py-5 container">
+  <h2 class="text-center section-title mb-4">Contact Us</h2>
+  <div class="row">
+    <div class="col-md-4">
+      <div class="contact-card">
+        <h5 class="mb-3">Get in Touch</h5>
+        <p><strong>📍 Address:</strong> Dar es Salaam, Tanzania</p>
+        <p><strong>📞 Phone:</strong> +255 754567697</p>
+        <p><strong>✉️ Email:</strong> ntandusii54@gmail.com</p>
+        <p><strong>🌐 Instagram:</strong> <a href="https://instagram.com/theo_philaus_empire" target="_blank">@theo_philaus_empire</a></p>
+        <p><strong>🌐 Facebook:</strong> <a href="https://facebook.com/theo_philaus_empire" target="_blank">theo_philaus_empire</a></p>
+      </div>
+    </div>
+    <div class="col-md-8">
+      <div class="contact-card">
+        <form id="whatsappForm">
+          <input type="text" id="name" class="form-control mb-3" placeholder="Your Name" required>
+          <input type="email" id="email" class="form-control mb-3" placeholder="Your Email" required>
+          <textarea id="message" class="form-control mb-3" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn btn-success w-100">Send via WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<a href="https://wa.me/255754567697" target="_blank" class="whatsapp-float">💬 Chat on WhatsApp</a>
+
+<footer>
+  <p>© 2025 Mwenzetu Korosho. All rights reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+<script>
+// navbar color on scroll
+window.addEventListener('scroll', () => {
+  document.querySelector('.navbar').classList.toggle('scrolled', window.scrollY > 50);
+});
+
+// whatsapp form
+document.getElementById("whatsappForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  let name = document.getElementById("name").value;
+  let email = document.getElementById("email").value;
+  let message = document.getElementById("message").value;
+  let phoneNumber = "255754567697";
+  let url = "https://wa.me/" + phoneNumber + "?text="
+            + "Hello, my name is " + encodeURIComponent(name) + "%0A"
+            + "Email: " + encodeURIComponent(email) + "%0A"
+            + "Message: " + encodeURIComponent(message);
+  window.open(url, "_blank").focus();
+});
+
+// fade-in for lazy images
+document.addEventListener("DOMContentLoaded", function() {
+  const imgs = document.querySelectorAll('img[loading="lazy"]');
+  imgs.forEach(img => {
+    if (img.complete) {
+      img.classList.add('loaded');
+    } else {
+      img.addEventListener('load', () => img.classList.add('loaded'));
+    }
+  });
+});
+</script>
+</body>
+</html>
